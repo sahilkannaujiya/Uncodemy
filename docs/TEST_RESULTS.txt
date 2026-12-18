@@ -1,0 +1,25 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_deleted_real_410 (test_guardian.GuardianTests.test_deleted_real_410) ... ok
+test_duplicate (test_guardian.GuardianTests.test_duplicate) ... ok
+test_gsc_mock (test_guardian.GuardianTests.test_gsc_mock) ... ok
+test_issues_resolve_after_verified_fix (test_guardian.GuardianTests.test_issues_resolve_after_verified_fix) ... ok
+test_redirect_and_robots (test_guardian.GuardianTests.test_redirect_and_robots) ... 2026-12-17 20:49:21,090 INFO HTTP Request: GET https://uncodemy.com/robots.txt "HTTP/1.1 200 OK"
+2026-12-17 20:49:21,090 INFO HTTP Request: GET https://uncodemy.com/blog/old "HTTP/1.1 301 Moved Permanently"
+2026-12-17 20:49:21,091 INFO HTTP Request: GET https://uncodemy.com/blog/new "HTTP/1.1 200 OK"
+ok
+test_seed_merge (test_guardian.GuardianTests.test_seed_merge) ... ok
+test_soft_removal (test_guardian.GuardianTests.test_soft_removal) ... ok
+test_url_variants_and_block (test_guardian.GuardianTests.test_url_variants_and_block) ... ok
+test_dashboard_auth_and_report (test_service.ServiceTest.test_dashboard_auth_and_report) ... 2026-12-17 20:49:21,701 INFO HTTP Request: GET http://testserver/ "HTTP/1.1 401 Unauthorized"
+2026-12-17 20:49:21,706 INFO HTTP Request: GET http://testserver/ "HTTP/1.1 200 OK"
+2026-12-17 20:49:21,714 INFO HTTP Request: GET http://testserver/api/summary "HTTP/1.1 200 OK"
+2026-12-17 20:49:21,720 INFO HTTP Request: GET http://testserver/issues.csv "HTTP/1.1 200 OK"
+ok
+test_worker_mock_cycle (test_service.ServiceTest.test_worker_mock_cycle) ... 2026-12-17 20:49:21,732 INFO Report {'inventory': 1, 'ever_scanned': 1, 'scanned_24h': 1, 'ever_inspected': 0, 'issue_counts': {}, 'latest_run': {'id': '349fd722-5dca-4e9c-aa95-25ed437deaa3', 'started': '2026-12-17T20:49:21Z', 'ended': '2026-12-17T20:49:21Z', 'state': 'complete', 'discovered': 0, 'attempted': 1, 'fetched': 1, 'note': 'AI reviewed 0 public excerpts; GSC integration disabled'}, 'as_of': '2026-12-17T20:49:21Z'}
+ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.659s
+
+OK

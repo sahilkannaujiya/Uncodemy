@@ -1,0 +1,9 @@
+.env
+secrets/
+*.db
+*.db-*
+reports/
+tests/
+docs/
+__pycache__/
+.git/
